@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "server": "Orlando",
+    "updatedAt": "",
+    "source": "Ожидает импорта и проверки по официальным публикациям Majestic RP Orlando.",
+    "verified": false
+  },
+  "codes": [
+    {
+      "id": "constitution",
+      "title": "Конституция штата",
+      "slug": "constitution",
+      "chapters": []
+    },
+    {
+      "id": "uk",
+      "title": "Уголовный кодекс",
+      "slug": "uk",
+      "chapters": []
+    },
+    {
+      "id": "koap",
+      "title": "Кодекс об административных правонарушениях",
+      "slug": "koap",
+      "chapters": []
+    },
+    {
+      "id": "traffic",
+      "title": "Правила дорожного движения",
+      "slug": "traffic",
+      "chapters": []
+    },
+    {
+      "id": "tk",
+      "title": "Трудовой кодекс",
+      "slug": "tk",
+      "chapters": []
+    },
+    {
+      "id": "upk",
+      "title": "Уголовно-процессуальный кодекс",
+      "slug": "upk",
+      "chapters": []
+    },
+    {
+      "id": "gpk",
+      "title": "Гражданско-процессуальный кодекс",
+      "slug": "gpk",
+      "chapters": []
+    },
+    {
+      "id": "government",
+      "title": "Постановления правительства",
+      "slug": "government",
+      "chapters": []
+    },
+    {
+      "id": "decrees",
+      "title": "Указы президента и мэра",
+      "slug": "decrees",
+      "chapters": []
+    },
+    {
+      "id": "regulations",
+      "title": "Регламенты и уставы фракций",
+      "slug": "regulations",
+      "chapters": []
+    }
+  ],
+  "decrees": []
+}

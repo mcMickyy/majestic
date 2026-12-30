@@ -1,0 +1,8 @@
+name = "orlando-legal-api"
+main = "src/index.js"
+compatibility_date = "2026-12-30"
+
+[vars]
+AI_BASE_URL = "https://api.aitunnel.ru/v1"
+AI_MODEL = "gpt-4o-mini"
+ALLOWED_ORIGIN = "https://mcmickyy.github.io"
