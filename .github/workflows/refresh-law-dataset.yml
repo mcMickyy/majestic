@@ -1,6 +1,8 @@
 name: Refresh Orlando law dataset
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '20 4 * * *'
 permissions:
   contents: write
 jobs:
