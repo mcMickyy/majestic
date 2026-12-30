@@ -1,0 +1,26 @@
+name: Refresh Orlando law dataset
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Import upstream dataset
+        run: node scripts/update-law-dataset.mjs
+      - name: Commit refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/laws.json data/laws/
+          if git diff --cached --quiet; then
+            echo "Законодательная база не изменилась."
+          else
+            git commit -m "Refresh Orlando legal dataset"
+            git push
+          fi
