@@ -77,7 +77,7 @@ Worker поддерживает SSE-стриминг и динамический
 1. Создайте **новый** API-ключ AITUNNEL. Ранее переданный в переписке ключ считайте раскрытым и сбросьте в кабинете AITUNNEL.
 2. Ограничьте новый ключ белым списком моделей и небольшим бюджетом, чтобы публичный сайт не мог расходовать неограниченную сумму.
 3. В Cloudflare создайте Worker с именем `orlando-legal-api`. Добавьте secret `AITUNNEL_API_KEY` со значением нового ключа. Не отправляйте его в чат и не сохраняйте в GitHub.
-4. Для деплоя через GitHub Actions добавьте в Settings → Secrets and variables → Actions два repository secret: `CLOUDFLARE_API_TOKEN` и `CLOUDFLARE_ACCOUNT_ID`. Затем запустите workflow **Deploy Orlando AI Worker**.
+4. Для деплоя через GitHub Actions создайте в Cloudflare API Token с правом **Edit Cloudflare Workers** для нужного аккаунта (при первом создании Worker может потребоваться роль Admin на уровне Workers). В GitHub откройте Settings → Secrets and variables → Actions и добавьте repository secrets `CLOUDFLARE_API_TOKEN` и `CLOUDFLARE_ACCOUNT_ID`. Затем запустите workflow **Deploy Orlando AI Worker**.
 5. Добавьте Cloudflare Rate Limiting Rule для пути `/api/chat`. В Worker есть дополнительный простой лимит на экземпляр; он не заменяет правило Cloudflare.
 6. После деплоя внесите адрес Worker в `config.json`: `{"aiProxyUrl":"https://orlando-legal-api.<ваш-subdomain>.workers.dev"}`.
 
