@@ -7,7 +7,7 @@ app.post('/api/chat',async c=>{
  const body=await c.req.json();
  const question=String(body.question||'').slice(0,4000);
  const context=String(body.context||'').slice(0,12000);
- const notes=String(body.notes||'').slice(0,2000);
+ const notes=String(body.notes||'').slice(0,2000);\n const history=Array.isArray(body.history)?body.history.slice(-12).map(m=>({role:m.role==='assistant'?'assistant':'user',content:String(m.content||'').slice(0,4000)})):[];
  const requested=String(body.model||c.env.AI_MODEL||'gpt-4o-mini');
  const model=allowedModels.includes(requested)?requested:(c.env.AI_MODEL||'gpt-4o-mini');
  if(!question.trim())return c.json({error:'Введите вопрос.'},400);
