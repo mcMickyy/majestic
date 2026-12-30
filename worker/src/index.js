@@ -25,7 +25,7 @@ async function getModels(env, force = false) {
   if (!keyResponse.ok) throw new Error('AITUNNEL не принял ключ. Проверьте его и срок действия.');
   const catalog = await catalogResponse.json();
   const keyInfo = await keyResponse.json();
-  const allowed = Array.isArray(keyInfo.allowed_models) ? new Set(keyInfo.allowed_models) : null;
+  const allowedList = Array.isArray(keyInfo.allowed_models) ? keyInfo.allowed_models : [];\n  // null и пустой список в AITUNNEL означают отсутствие ограничения по моделям.\n  const allowed = allowedList.length ? new Set(allowedList) : null;
   const models = Object.entries(catalog)
     .filter(([id]) => !allowed || allowed.has(id))
     .map(([id, info]) => ({
