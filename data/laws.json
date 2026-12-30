@@ -1,70 +1,48 @@
 {
   "meta": {
     "server": "Orlando",
-    "updatedAt": "",
-    "source": "Ожидает импорта и проверки по официальным публикациям Majestic RP Orlando.",
-    "verified": false
+    "updatedAt": "2026-12-29T11:11:42Z",
+    "datasetDate": "2026-12-29",
+    "rulesDate": "2026-12-24",
+    "source": "Автоматически собранная копия публичных материалов форума Majestic RP, импортированная из сообщества Protocol-Data.",
+    "primarySource": "https://forum.majestic-rp.ru/",
+    "datasetUrl": "https://github.com/Fox-Cod/Protocol-Data",
+    "datasetChecksums": {
+      "orlando": "4ef611e18dbec002",
+      "rules": "7fac22c37cfc068c"
+    },
+    "verified": false,
+    "disclaimer": "Неофициальная производная база. Возможны ошибки парсинга, устаревшие редакции, неполные названия и нумерация. Сверяйте каждую норму с первоисточником форума. Тексты принадлежат Majestic RP и авторам соответствующих публикаций.",
+    "coverage": {
+      "codes": 34,
+      "articles": 1347,
+      "generalRules": 19,
+      "ruleArticles": 740,
+      "decrees": 0,
+      "missing": "Отдельные постановления правительства, указы и индивидуальные регламенты фракций в наборе Protocol-Data не представлены; требуется отдельный импорт."
+    }
   },
-  "codes": [
+  "shards": [
     {
-      "id": "constitution",
-      "title": "Конституция штата",
-      "slug": "constitution",
-      "chapters": []
+      "path": "data/laws/chunk-01.json"
     },
     {
-      "id": "uk",
-      "title": "Уголовный кодекс",
-      "slug": "uk",
-      "chapters": []
+      "path": "data/laws/chunk-02.json"
     },
     {
-      "id": "koap",
-      "title": "Кодекс об административных правонарушениях",
-      "slug": "koap",
-      "chapters": []
+      "path": "data/laws/chunk-03.json"
     },
     {
-      "id": "traffic",
-      "title": "Правила дорожного движения",
-      "slug": "traffic",
-      "chapters": []
+      "path": "data/laws/chunk-04.json"
     },
     {
-      "id": "tk",
-      "title": "Трудовой кодекс",
-      "slug": "tk",
-      "chapters": []
+      "path": "data/laws/chunk-05.json"
     },
     {
-      "id": "upk",
-      "title": "Уголовно-процессуальный кодекс",
-      "slug": "upk",
-      "chapters": []
+      "path": "data/laws/chunk-06.json"
     },
     {
-      "id": "gpk",
-      "title": "Гражданско-процессуальный кодекс",
-      "slug": "gpk",
-      "chapters": []
-    },
-    {
-      "id": "government",
-      "title": "Постановления правительства",
-      "slug": "government",
-      "chapters": []
-    },
-    {
-      "id": "decrees",
-      "title": "Указы президента и мэра",
-      "slug": "decrees",
-      "chapters": []
-    },
-    {
-      "id": "regulations",
-      "title": "Регламенты и уставы фракций",
-      "slug": "regulations",
-      "chapters": []
+      "path": "data/laws/chunk-07.json"
     }
   ],
   "decrees": []
