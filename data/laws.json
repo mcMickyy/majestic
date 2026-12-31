@@ -4,7 +4,7 @@
     "updatedAt": "2026-12-29T11:11:42Z",
     "datasetDate": "2026-12-29",
     "rulesDate": "2026-12-24",
-    "source": "Автоматически собранная копия публичных материалов форума Majestic RP, импортированная из сообщества Protocol-Data.",
+    "source": "Автоматически собранная копия публичных материалов форума Majestic RP из сообщества Protocol-Data.",
     "primarySource": "https://forum.majestic-rp.ru/",
     "datasetUrl": "https://github.com/Fox-Cod/Protocol-Data",
     "datasetChecksums": {
@@ -12,15 +12,14 @@
       "rules": "7fac22c37cfc068c"
     },
     "verified": false,
-    "disclaimer": "Неофициальная производная база. Возможны ошибки парсинга, устаревшие редакции, неполные названия и нумерация. Сверяйте каждую норму с первоисточником форума. Тексты принадлежат Majestic RP и авторам соответствующих публикаций.",
+    "disclaimer": "Неофициальная производная база. Возможны ошибки парсинга, устаревшие редакции, неполные названия и нумерация. Сверяйте каждую норму с первоисточником форума.",
     "coverage": {
       "codes": 34,
       "articles": 1347,
       "generalRules": 19,
       "ruleArticles": 740,
-      "decrees": 10,
-      "missing": "Отдельные постановления правительства, указы и индивидуальные регламенты фракций в наборе Protocol-Data не представлены; требуется отдельный импорт. Публичный реестр GOV Orlando содержит только опубликованные документы и не подтверждает полноту судебных ордеров/решений, документов иных ведомств и архивов Discord/форума.",
-      "decreeSource": "GOV Orlando public documents register; initial import of currently indexed entries only; not exhaustive"
+      "decrees": 0,
+      "missing": "Отдельные постановления правительства, указы и индивидуальные регламенты фракций в этом наборе не представлены."
     }
   },
   "shards": [
@@ -46,158 +45,5 @@
       "path": "data/laws/chunk-07.json"
     }
   ],
-  "decrees": [
-    {
-      "id": "AS-366",
-      "num": "AS-366",
-      "title": "Ордер Arrest and Search в отношении Mattew Morgan",
-      "kind": "warrant",
-      "category": "Ордер",
-      "authority": "Офис Генерального прокурора / исполнение USSS при содействии FIB",
-      "author": "Kaito Shedaran (подписант); публикация Lu Coil",
-      "date": "2026-07-16",
-      "publishedAt": "2026-07-16T21:22:00",
-      "status": "Истёк",
-      "text": "Ордер от 16.07.2026 по делу № УП-89248/03. Подписан заместителем Генерального прокурора Kaito Shedaran. Исполнитель — USSS, содействие — FIB. В оригинале указан срок действия 30 дней; на дату импорта 21.09.2026 срок истёк. Сведения об исполнении в доступной карточке отсутствуют.",
-      "sourceUrl": "https://gov-orlando.org/documents/2ab6e61f-48a1-44ff-a0c7-4f19f86408d9",
-      "attachment": "Скан PNG в карточке источника",
-      "verified": false
-    },
-    {
-      "id": "DT-T-0003",
-      "num": "DT-T-0003",
-      "title": "О графике плановых финансовых аудитов государственных организаций",
-      "kind": "decree",
-      "category": "Указ",
-      "authority": "Департамент финансов GOV",
-      "author": "Lidiya Doom (подписант); публикация Lu Coil",
-      "date": "2026-09-15",
-      "publishedAt": "2026-09-15T12:08:00",
-      "status": "Действует (период мероприятий завершён)",
-      "text": "Указ Департамента финансов от 15.09.2026 утверждает график аудитов: LSCSD — 17.09.2026 в 19:00, LSPD — 20.09.2026 в 19:00, FIB — 20.09.2026 в 21:00. Результаты оформлены отдельными указами DT-TFCS-0004, DT-TFCS-0005 и DT-TFCS-0006.",
-      "sourceUrl": "https://gov-orlando.org/documents/3f287be3-c6f0-4084-9e5a-bc73e2a9f0eb",
-      "attachment": "Скан JPEG в карточке источника",
-      "verified": false
-    },
-    {
-      "id": "DT-TFCS-0004",
-      "num": "DT-TFCS-0004",
-      "title": "О завершении финансового аудита LSCSD",
-      "kind": "decree",
-      "category": "Указ",
-      "authority": "Департамент финансов GOV",
-      "author": "Lidiya Doom (заместитель главы ДФ)",
-      "date": "2026-09-17",
-      "status": "Действует",
-      "text": "Указ Департамента финансов от 17.09.2026 о завершении финансового аудита Los Santos Country Sheriff Department. В опубликованном описании указано, что нарушений не установлено и основания для мер финансового реагирования отсутствуют.",
-      "sourceUrl": "https://gov-orlando.org/documents?kind=decree",
-      "attachment": "Скан JPEG; требуется OCR/ручная сверка",
-      "verified": false
-    },
-    {
-      "id": "DT-TFCS-0005",
-      "num": "DT-TFCS-0005",
-      "title": "О завершении финансового аудита LSPD",
-      "kind": "decree",
-      "category": "Указ",
-      "authority": "Департамент финансов GOV",
-      "author": "Lidiya Doom (заместитель главы ДФ)",
-      "date": "2026-09-20",
-      "status": "Действует",
-      "text": "Указ Департамента финансов от 20.09.2026 о завершении финансового аудита Los Santos Police Department. В опубликованном описании указано, что нарушений не установлено и основания для мер финансового реагирования отсутствуют.",
-      "sourceUrl": "https://gov-orlando.org/documents?kind=decree",
-      "attachment": "Скан JPEG; требуется OCR/ручная сверка",
-      "verified": false
-    },
-    {
-      "id": "DT-TFCS-0006",
-      "num": "DT-TFCS-0006",
-      "title": "О завершении финансового аудита FIB",
-      "kind": "decree",
-      "category": "Указ",
-      "authority": "Департамент финансов GOV",
-      "author": "Lidiya Doom (заместитель главы ДФ)",
-      "date": "2026-09-20",
-      "status": "Действует",
-      "text": "Указ Департамента финансов от 20.09.2026 о завершении финансового аудита Federal Investigation Bureau. В опубликованном описании указано, что нарушений не установлено и основания для мер финансового реагирования отсутствуют.",
-      "sourceUrl": "https://gov-orlando.org/documents?kind=decree",
-      "attachment": "Скан JPEG; требуется OCR/ручная сверка",
-      "verified": false
-    },
-    {
-      "id": "644",
-      "num": "644",
-      "title": "Постановление о возбуждении уголовного дела",
-      "kind": "prosecution",
-      "category": "Постановление прокуратуры",
-      "authority": "Офис Генерального прокурора",
-      "author": "Lloyd Montgomery",
-      "date": "2026-09-21",
-      "status": "Опубликован",
-      "text": "Постановление прокурора Lloyd Montgomery от 21.09.2026 о возбуждении уголовного дела DJA-200926-LM04 в отношении сотрудника LSPD Zheka Teiko по признакам нарушения ч. 1 ст. 15.6 УК. Доступная карточка подтверждает публикацию, но не подтверждает последующее исполнение, отмену или изменение.",
-      "sourceUrl": "https://gov-orlando.org/documents/46070519-d3e8-400f-a577-bc9bb8f3a03d",
-      "attachment": "Скан JPEG; требуется OCR/ручная сверка",
-      "verified": false
-    },
-    {
-      "id": "647",
-      "num": "647",
-      "title": "Постановление о возбуждении уголовного дела по обращению",
-      "kind": "prosecution",
-      "category": "Постановление прокуратуры",
-      "authority": "Офис Генерального прокурора",
-      "author": "Lloyd Montgomery",
-      "date": "2026-09-21",
-      "status": "Опубликован",
-      "text": "Постановление прокурора Lloyd Montgomery от 21.09.2026 о возбуждении уголовного дела DJR-CM-05 в отношении сотрудника FIB Nilson Dredd по обращению Cameron Macarthur.",
-      "sourceUrl": "https://gov-orlando.org/documents?kind=prosecution",
-      "attachment": "Скан PNG; требуется OCR/ручная сверка",
-      "verified": false
-    },
-    {
-      "id": "654",
-      "num": "654",
-      "title": "Постановление о наложении штрафной санкции",
-      "kind": "prosecution",
-      "category": "Постановление прокуратуры",
-      "authority": "Офис Генерального прокурора",
-      "author": "Lloyd Montgomery",
-      "date": "2026-09-21",
-      "status": "Опубликован",
-      "text": "Постановление прокурора Lloyd Montgomery от 21.09.2026 о назначении сотруднику LSPD Zheka Teiko административного штрафа 19 000 долларов. В описании указан срок оплаты 24 часа с момента публикации.",
-      "sourceUrl": "https://gov-orlando.org/documents?kind=prosecution",
-      "attachment": "Скан PNG; требуется OCR/ручная сверка",
-      "verified": false
-    },
-    {
-      "id": "657",
-      "num": "657",
-      "title": "Постановление о назначении штрафной санкции",
-      "kind": "prosecution",
-      "category": "Постановление прокуратуры",
-      "authority": "Офис Генерального прокурора",
-      "author": "Daimon Hiddens (старший прокурор)",
-      "date": "2026-09-21",
-      "status": "Опубликован",
-      "text": "Постановление старшего прокурора Daimon Hiddens от 21.09.2026 о назначении сотруднику FIB Anton Aptekov уголовного штрафа 70 000 долларов. В описании указан срок оплаты 24 часа с момента публикации.",
-      "sourceUrl": "https://gov-orlando.org/documents?kind=prosecution",
-      "attachment": "Скан PNG; требуется OCR/ручная сверка",
-      "verified": false
-    },
-    {
-      "id": "629",
-      "num": "629",
-      "title": "Постановление об истребовании видеофиксации",
-      "kind": "prosecution",
-      "category": "Постановление прокуратуры",
-      "authority": "Офис Генерального прокурора",
-      "author": "Robert Seluk",
-      "date": "2026-09-20",
-      "status": "Опубликован",
-      "text": "Прокурор Robert Seluk истребует у сотрудника LSCSD с ОПЗ №37612 видеофиксацию задержания и ареста гражданина. В описании указан срок исполнения 24 часа с момента публикации.",
-      "sourceUrl": "https://gov-orlando.org/documents?kind=prosecution",
-      "attachment": "Скан PNG; требуется OCR/ручная сверка",
-      "verified": false
-    }
-  ]
+  "decrees": []
 }
