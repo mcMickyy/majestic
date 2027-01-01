@@ -1,23 +1,23 @@
 {
   "meta": {
     "server": "Orlando",
-    "updatedAt": "2026-12-29T11:11:42Z",
-    "datasetDate": "2026-12-29",
-    "rulesDate": "2026-12-24",
+    "updatedAt": "2027-01-01T09:44:53Z",
+    "datasetDate": "2027-01-01",
+    "rulesDate": "2027-01-01",
     "source": "Автоматически собранная копия публичных материалов форума Majestic RP из сообщества Protocol-Data.",
     "primarySource": "https://forum.majestic-rp.ru/",
     "datasetUrl": "https://github.com/Fox-Cod/Protocol-Data",
     "datasetChecksums": {
-      "orlando": "4ef611e18dbec002",
-      "rules": "7fac22c37cfc068c"
+      "orlando": "dbd38e08ca950002",
+      "rules": "c9c7eac07c6c102a"
     },
     "verified": false,
     "disclaimer": "Неофициальная производная база. Возможны ошибки парсинга, устаревшие редакции, неполные названия и нумерация. Сверяйте каждую норму с первоисточником форума.",
     "coverage": {
-      "codes": 34,
-      "articles": 1347,
+      "codes": 33,
+      "articles": 1345,
       "generalRules": 19,
-      "ruleArticles": 740,
+      "ruleArticles": 697,
       "decrees": 0,
       "missing": "Отдельные постановления правительства, указы и индивидуальные регламенты фракций в этом наборе не представлены."
     }
